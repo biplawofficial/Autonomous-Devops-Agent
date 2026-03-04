@@ -1,0 +1,9 @@
+.env
+.vscode
+__pycache__
+/agent/__pycache__
+/core/__pycache__
+/db/__pycache__
+/api/__pycache__
+/tools/__pycache__
+/workers/__pycache__

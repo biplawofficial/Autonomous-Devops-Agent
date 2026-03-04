@@ -11,6 +11,7 @@ Return ONLY JSON:
 {"tool": "<name>", "args": { ... }}
 
 available tools:
+- git_remote_add(repo_path: str, name: str, url: str)
 - git_init(repo_path: str)
 - git_clone(repo_url: str, dest: str)
 - git_status(repo_path: str)
